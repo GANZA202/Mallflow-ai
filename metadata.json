@@ -1,0 +1,6 @@
+{
+  "name": "MallFlow",
+  "description": "Enterprise Shopping Mall Management System featuring Shop & Tenant analytics, Employee scheduling, Inventory, Sales, and Event Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
